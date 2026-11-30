@@ -185,6 +185,7 @@ ORDER BY customers DESC;
 
 Time Travel では、**過去の時点のデータ**も参照できます。
 3 章の UPDATE を実行する前の会員ランクを見てみます。
+3 章の SWAP で、UPDATE したテーブルは `customers` という名前になっています。そのため `customers` を Time Travel で読みます。
 
 ```sql 4-5
 -- Time Travel で修正前（3 章の UPDATE を実行する前）のデータを確認
@@ -339,7 +340,7 @@ LIMIT 6;
 
 動的テーブル同士の依存関係は、Snowsight 上でグラフとして確認できます。
 
-1. Snowsight 左メニュー **カタログ → データベースエクスプローラー** を開く
+1. Snowsight 左メニュー **カタログ → エクスプローラー** を開く
 2. **AI_HANDSON_DB → CRM → 動的テーブル → DT_MONTHLY_CATEGORY_SALES** を選択
 3. **グラフ** タブを開く
 
