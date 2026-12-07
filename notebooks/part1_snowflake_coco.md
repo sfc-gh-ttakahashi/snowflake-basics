@@ -1,4 +1,4 @@
-# Part 1 : Cortex Code (CoCo) 活用例
+# Part 1 : Snowflake CoCo 活用例
 
 > **CoCo の開き方:** Snowsight の右下の **CoCo アイコン（吹き出し）** をクリックすると、チャットパネルが開きます。
 
